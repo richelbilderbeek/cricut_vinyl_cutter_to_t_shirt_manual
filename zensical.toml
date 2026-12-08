@@ -1,0 +1,102 @@
+# Configuration of the Zensical website
+# See https://zensical.org/docs/setup/basics/
+[project]
+site_name = "Cricut vinyl cutter to T-shirt manual"
+site_url = "https://richelbilderbeek.github.io/cricut_vinyl_cutter_to_t_shirt_manual/"
+repo_url = "https://github.com/richelbilderbeek/cricut_vinyl_cutter_to_t_shirt_manual"
+edit_uri = "blob/main/docs/"
+
+nav = [
+  { "Home" = "index.md" },
+  { "Steps" = [
+      { "Procedure overview" = "steps/procedure.md" },
+      { "0. Check if Design Space is already installed" = "steps/0_check.md" },
+      { "1. Install Design Space" = "steps/1_install_design_space.md" },
+      { "2. Set up the vinyl cutter in Design Space" = "steps/2_setup_design_space.md" },
+      { "3. Get t-shirts" = "steps/3_get_t_shirts.md" },
+      { "4. Get vinyl" = "steps/4_get_vinyl.md" },
+      { "5. Connect the vinyl cutter" = "steps/5_connect_vinyl_cutter.md" },
+      { "6. Upload your design" = "steps/6_upload_design.md" },
+      { "7. Place vinyl on the mat" = "steps/7_place_vinyl_on_mat.md" },
+      { "8. Choose the cut settings" = "steps/8_choose_cut_settings.md" },
+      { "9. Cut" = "steps/9_cut.md" },
+      { "10. Setup heat press" = "steps/10_setup_heat_press.md" },
+      { "11. Peel the vinyl" = "steps/11_peel_vinyl.md" },
+      { "12. Transfer vinyl to t-shirt" = "steps/12_transfer_vinyl_to_t_shirt.md" },
+      { "Create an SVG" = "steps/create_svg/README.md" },
+      { "Install Inkscape" = "steps/install_inkscape.md" },
+      { "Use text" = "steps/use_text.md" }
+  ]},
+  { "Misc" = [
+      { "Code of conduct" = "CODE_OF_CONDUCT.md" },
+      { "Contributing" = "CONTRIBUTING.md" },
+      { "Data" = "data/README.md" },
+      { "License" = "LICENSE.md" },
+      { "PDFs" = "pdfs/README.md" },
+      { "SVGs" = "svgs/README.md" },
+      { "Text on vinyl cutter" = "text_on_vinyl_cutter.md" },
+      { "Time estimates" = "time_estimates.md" },
+      { "Troubleshooting" = "troubleshooting/README.md" },
+      { "Workshop" = "workshop/README.md" }
+  ]}
+]
+
+# Files that are part of the website, but not in the navigation
+not_in_nav = """
+misc/foreword/README.md
+misc/theory_cover/README.md
+scripts/README.md
+workshop/letter_to_parents.md
+"""
+
+[project.theme]
+language = "en"
+logo = "svgs/2024_logo_Simple_Black_thumbnail.png"
+
+features = [
+  "toc.integrate",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.sections",
+  "navigation.path",
+  "navigation.footer",
+  "navigation.expand",
+  "search.suggest",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.action.edit",
+  "content.action.view"
+]
+
+[project.theme.font]
+text = "Lato"
+code = "JetBrains Mono"
+
+[project.theme.palette]
+primary = "black"
+
+[project.markdown_extensions.toc]
+toc_depth = 2
+permalink = true
+permalink_title = "Anchor link to this section for reference"
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
+]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.pymdownx.emoji]
+emoji_index = "zensical.extensions.emoji.twemoji"
+emoji_generator = "zensical.extensions.emoji.to_svg"
